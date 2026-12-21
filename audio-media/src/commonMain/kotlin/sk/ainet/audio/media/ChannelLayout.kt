@@ -1,4 +1,4 @@
-package sk.ainet.data.media
+package sk.ainet.audio.media
 
 /**
  * Memory layout for audio sample data.

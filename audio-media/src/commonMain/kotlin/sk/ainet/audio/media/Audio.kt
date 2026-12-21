@@ -1,4 +1,4 @@
-package sk.ainet.data.media
+package sk.ainet.audio.media
 
 import sk.ainet.lang.tensor.Tensor
 import sk.ainet.lang.tensor.Shape

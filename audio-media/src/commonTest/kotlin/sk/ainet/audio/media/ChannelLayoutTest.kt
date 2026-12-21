@@ -1,4 +1,4 @@
-package sk.ainet.data.media
+package sk.ainet.audio.media
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
