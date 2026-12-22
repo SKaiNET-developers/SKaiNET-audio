@@ -14,6 +14,7 @@ Shared audio preprocessing and streaming utilities for the SKaiNET.
 | `audio-mel` | `MelSpectrogram(filterbank, MelConfig)` — parameterized log-mel: `MelConfig.whisper()` (80 mel, verified vs `whisper.log_mel_spectrogram` golden), `MelConfig.parakeet()` (128 mel, natural length). Plus `MelFilterbanks.slaney(...)` generation. |
 | `audio-source` | `AudioSource` Flow abstraction + `WavAudioSource` (jvm) + `MicAudioSource` (android, AudioRecord). |
 | `audio-stream` | `windows(...)` — chunk-boundary-independent window buffering with terminal-window marking. |
+| `audio-media` | `Audio` — a SKaiNET tensor with its sample rate and `ChannelLayout`. The only module that depends on the SKaiNET engine (`skainet-lang-core`); moved from the engine's `skainet-data-media`. |
 | `audio-vad` | `VoiceActivityDetector` (+ default `EnergyVad`) and `Endpointer` — line-oriented speech events (`LineOpened` / `Pcm` / `LineClosed`) that drive a streaming cartridge's line semantics. |
 
 ## Building
