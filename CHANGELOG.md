@@ -6,6 +6,17 @@ All notable changes to SKaiNET-audio are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **`audio-media`: `Audio` and `ChannelLayout`, moved from the SKaiNET engine**
+  ([SKaiNET #1748](https://github.com/SKaiNET-developers/SKaiNET/issues/1748)). `Audio<T, V>` is a
+  SKaiNET tensor together with its sample rate and channel layout. The classes come from the
+  engine module `skainet-data-media` (engine `develop` at `96f6244b`) with their history. The
+  package changes from `sk.ainet.data.media` to `sk.ainet.audio.media`, so that they can be used
+  next to engine 0.68.0, which still contains the old ones; class and function names are
+  unchanged. `audio-media` is the only module that depends on the engine
+  (`sk.ainet.core:skainet-lang-core:0.68.0`); the other modules stay free of it.
+
 ## [0.2.2] - 2026-10-21
 
 ### Changed

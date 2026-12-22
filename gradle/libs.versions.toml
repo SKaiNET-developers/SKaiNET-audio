@@ -1,12 +1,15 @@
 [versions]
 agp = "9.2.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 android-minSdk = "24"
 android-compileSdk = "36"
 kotlinxCoroutines = "1.11.0"
 junit = "4.13.2"
+# The SKaiNET engine release that audio-media is built against. No other module uses the engine.
+skainet = "0.68.0"
 
 [libraries]
+skainet-lang-core       = { module = "sk.ainet.core:skainet-lang-core", version.ref = "skainet" }
 kotlinx-coroutines      = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
 kotlin-test             = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }

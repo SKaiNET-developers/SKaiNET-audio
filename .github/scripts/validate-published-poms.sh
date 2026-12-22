@@ -17,7 +17,7 @@ set -euo pipefail
 GROUP_PATH="sk/ainet/audio"
 GROUP_ID="sk.ainet.audio"
 REPO_ROOT="${HOME}/.m2/repository/${GROUP_PATH}"
-EXPECTED_MODULES=(audio-core audio-wav audio-mel audio-source audio-stream audio-vad)
+EXPECTED_MODULES=(audio-core audio-wav audio-mel audio-source audio-stream audio-vad audio-media)
 
 if [[ ! -d "${REPO_ROOT}" ]]; then
   echo "ERROR: no published artifacts found under ${REPO_ROOT}" >&2
