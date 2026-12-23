@@ -6,6 +6,10 @@ All notable changes to SKaiNET-audio are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-23
+
+Built against SKaiNET core 0.69.0. No change in this library's own code.
+
 ### Changed
 
 - **Built against SKaiNET core 0.69.0** (was 0.68.0). No source change was needed.
@@ -92,7 +96,8 @@ Generalized from the audio and stream modules of the SKaiNET Whisper project.
 - Maven Central publishing under `sk.ainet.audio:audio-*`, mirroring the SKaiNET engine
   repository's release workflow.
 
-[Unreleased]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.3.0...HEAD
+[Unreleased]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.3.1...HEAD
+[0.3.1]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.3.0...0.3.1
 [0.3.0]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.2.2...0.3.0
 [0.2.2]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.2.1...0.2.2
 [0.2.1]: https://github.com/SKaiNET-developers/SKaiNET-audio/compare/0.2.0...0.2.1
