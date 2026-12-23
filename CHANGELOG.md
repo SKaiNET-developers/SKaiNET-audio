@@ -6,6 +6,10 @@ All notable changes to SKaiNET-audio are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Built against SKaiNET core 0.69.0** (was 0.68.0). No source change was needed.
+
 ## [0.3.0] - 2026-12-22
 
 ### Added
