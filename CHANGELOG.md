@@ -6,6 +6,14 @@ All notable changes to SKaiNET-audio are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Built against SKaiNET core 0.70.0** (was 0.69.0)
+  ([#40](https://github.com/SKaiNET-developers/SKaiNET-audio/issues/40)). Core 0.70.0 renames the execution
+  contexts and takes the operations off the tensor. The sources of this library needed no change, and its public
+  API is the same. One test uses `DataTensor` where it used `VoidOpsTensor`. Code of your own that computes with
+  tensors follows the migration tables in the core changelog for 0.70.0.
+
 ## [0.3.1] - 2026-12-23
 
 Built against SKaiNET core 0.69.0. No change in this library's own code.

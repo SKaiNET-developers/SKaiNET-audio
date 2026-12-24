@@ -6,7 +6,7 @@ android-compileSdk = "36"
 kotlinxCoroutines = "1.11.0"
 junit = "4.13.2"
 # The SKaiNET engine release that audio-media is built against. No other module uses the engine.
-skainet = "0.69.0"
+skainet = "0.70.0"
 
 [libraries]
 skainet-lang-core       = { module = "sk.ainet.core:skainet-lang-core", version.ref = "skainet" }
